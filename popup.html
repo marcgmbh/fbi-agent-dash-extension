@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FBI Agent Dash</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="badge">FBI</div>
+      <h1>Agent Dashboard</h1>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span class="stat-label">Current Tab</span>
+        <span class="stat-value" id="current-url">Loading...</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Session Tabs</span>
+        <span class="stat-value" id="tab-count">—</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Notes Saved</span>
+        <span class="stat-value" id="notes-count">0</span>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>Field Notes</h2>
+      <textarea id="note-input" placeholder="Enter field note..." rows="4"></textarea>
+      <div class="actions">
+        <button id="save-note">Save Note</button>
+        <button id="clear-notes" class="secondary">Clear All</button>
+      </div>
+    </section>
+
+    <section class="saved-notes">
+      <ul id="notes-list"></ul>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
